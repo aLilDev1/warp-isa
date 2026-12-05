@@ -1,12 +1,12 @@
-The *instruction* directory of this repository is structured as stated.
-This file may be changed, but those changes would only apply to new or changed codes.
-
-> *Category name and hexadecimal code byte* as directory,
-> &emsp; *Section name and hexadecimal code byte* as directory, with files listed below inside if directly linked to instruction.
-> &emsp;&emsp; *Mnemonic of instruction, and hexadecimal code byte* as directory, with files listed below inside.
->
-> *notes.md*, includes more notes about a specific code.
-
+The *instruction* directory of this repository is structured as stated.  
+This file may be changed, but those changes would only apply to new or changed codes.  
+  
+*Category name and hexadecimal code byte* as directory,  
+&emsp; *Section name and hexadecimal code byte* as directory, with files listed below inside if directly linked to instruction.  
+&emsp;&emsp; *Mnemonic of instruction, and hexadecimal code byte* as directory, with files listed below inside.  
+  
+*notes.md*, includes more notes about a specific code.  
+  
 Instructions directories usually includes:
 | ***File name***   | ***Required?*** | ***Description***                                                                                    | 
 |-------------------|-----------------|------------------------------------------------------------------------------------------------------|
